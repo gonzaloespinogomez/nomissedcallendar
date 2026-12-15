@@ -58,11 +58,11 @@ def main() -> int:
     html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', lambda m: inline_css(m.group(1)), html)
     html = re.sub(r'<script src="([^"]+)"></script>', lambda m: inline_js(m.group(1)), html)
 
-    def img(m):
-        p = ROOT / m.group(1)
-        return f'src="{data_uri(p)}"' if p.is_file() else m.group(0)
+    def img_attr(m):
+        p = ROOT / m.group(2)
+        return f'{m.group(1)}="{data_uri(p)}"' if p.is_file() else m.group(0)
 
-    html = re.sub(r'src="(assets/img/[^"]+)"', img, html)
+    html = re.sub(r'(src|href)="(assets/img/[^"]+)"', lambda m: img_attr(m), html)
     out = ROOT / args.output
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")

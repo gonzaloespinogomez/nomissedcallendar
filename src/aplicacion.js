@@ -336,6 +336,13 @@ Catalogo.app = (function () {
       t.setAttribute('aria-selected', v === app.vista);
       t.tabIndex = v === app.vista ? 0 : -1;
     });
+    // En pantallas estrechas la barra de pestañas se desplaza en horizontal:
+    // centra la pestaña activa para que siempre se vea.
+    const activa = document.getElementById('pestana-' + app.vista), barra = activa.parentNode;
+    if (barra.scrollWidth > barra.clientWidth) {
+      const ra = activa.getBoundingClientRect(), rb = barra.getBoundingClientRect();
+      barra.scrollLeft += (ra.left + ra.width / 2) - (rb.left + rb.width / 2);
+    }
     document.getElementById('filtros').hidden = app.vista === 'datos';
     document.getElementById('perfil').hidden = app.vista === 'datos';
     pintarPerfil();

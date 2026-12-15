@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- unMissedCallEndar icon (MIT licence, see LICENSE) -->
+  <rect x="5" y="10" width="54" height="50" rx="6" fill="#fff" stroke="#1c4292" stroke-width="4"/>
+  <path d="M5 24h54" stroke="#1c4292" stroke-width="4"/>
+  <path d="M19 4v12M45 4v12" stroke="#1c4292" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="38" cy="42" r="8" fill="none" stroke="#c0392b" stroke-width="3.5"/>
+  <circle cx="38" cy="42" r="3" fill="#c0392b"/>
+  <g fill="#1c4292"><circle cx="16" cy="34" r="2.6"/><circle cx="27" cy="34" r="2.6"/><circle cx="38" cy="34" r="2.6"/><circle cx="49" cy="34" r="2.6"/><circle cx="16" cy="50" r="2.6"/><circle cx="27" cy="50" r="2.6"/><circle cx="49" cy="50" r="2.6"/></g>
+</svg>

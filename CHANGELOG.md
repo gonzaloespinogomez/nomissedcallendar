@@ -12,6 +12,7 @@ are about structure, documentation and data interoperability.
 
 ### Changed
 
+- Mobile: the active tab is scrolled into view in the narrow tab bar; added a favicon (also inlined in the single-file build).
 - README: new section "Adapting unMissedCallEndar to your data" (replacing the CSV, what `datos-embebidos.js` is, regeneration and validation).
 - Added the origin of the tool at IMB-CNM (CSIC) and the María de Maeztu acknowledgement (README, CITATION.cff, codemeta.json, "About the data" view and footer).
 - Repository reorganised: `js/` → `src/`, `js/idiomas/` → `src/i18n/`,
