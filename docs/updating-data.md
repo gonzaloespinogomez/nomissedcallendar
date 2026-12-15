@@ -1,5 +1,11 @@
 # Updating the data
 
+The app reads `data/convocatorias.csv` and `data/traducciones_convocatorias.csv`.
+`data/datos-embebidos.js` is a copy of both packed as JavaScript, used only
+when `index.html` is opened with a double click (browsers block reading local
+files from `file://`). From a web server the CSV files are read directly.
+**Regenerate it after every change**, or the double-click version keeps the old data.
+
 1. **Edit** `data/convocatorias.csv` with a spreadsheet (Excel, LibreOffice,
    Numbers) and save as *CSV UTF-8* with `;` as separator. Write dates as
    `DD/MM/YYYY`. Add the Catalan and English texts of new or changed rows to

@@ -70,6 +70,47 @@ attached to every [GitHub release](../../releases) (it is not kept in the
 repository). To build it yourself: `python3 tools/build_single_file.py`
 (output in `dist/`, ignored by git).
 
+## Adapting unMissedCallEndar to your data
+
+Changing the data is the most common task, and it needs **no change to the
+code**. The app reads two CSV files:
+
+| File | What it holds |
+|---|---|
+| `data/convocatorias.csv` | the calls and their dates (master file) |
+| `data/traducciones_convocatorias.csv` | Catalan and English texts for each call |
+
+**What `data/datos-embebidos.js` is.** When `index.html` is opened with a
+double click (`file://`), browsers do not let a page read other files on the
+disk, so the app cannot open the CSV files. `datos-embebidos.js` is a copy of
+both CSV files packed as JavaScript, which the browser *does* load. When the
+app runs from a web server (GitHub Pages, Cloudflare Pages, any host) it reads
+the CSV files directly and this copy is not used.
+
+> **Important:** after changing a CSV, regenerate `datos-embebidos.js`.
+> Otherwise the app opened with a double click keeps showing the **old** data,
+> while the web version already shows the new data.
+
+**Steps** (Python 3, no extra packages):
+
+1. Edit `data/convocatorias.csv` in a spreadsheet, or replace it with your own
+   file. Keep the **same file name** and the same columns (`ID`, `Short name`,
+   `Call`, `Objective`, `Category`, `Funding Body`, then two columns per year:
+   `YYYY Application window open` / `closed`). Save as *CSV UTF-8* with `;`
+   as separator and dates as `DD/MM/YYYY`.
+2. Check it: `python3 tools/validate_data.py` (fix every `ERROR`).
+3. Regenerate the derived files:
+   ```bash
+   python3 tools/build_embedded_data.py   # data/datos-embebidos.js (double-click use)
+   python3 tools/build_open_data.py       # data/open/ and datapackage.json (reuse)
+   ```
+4. Open the app and look at *About the data*: it shows the update date and any
+   warning about the new file.
+5. Commit and push. The web version updates by itself.
+
+Adding a year, adding a call and adding categories are explained in
+[`docs/updating-data.md`](docs/updating-data.md).
+
 ## Repository layout
 
 ```
@@ -118,13 +159,7 @@ vocabulary for the date type, translations, JSON). All files and columns are
 described in [`data/datapackage.json`](data/datapackage.json) and
 [`docs/data-model.md`](docs/data-model.md).
 
-```bash
-python3 tools/validate_data.py        # check the CSV files
-python3 tools/build_embedded_data.py  # refresh data/datos-embebidos.js
-python3 tools/build_open_data.py      # refresh data/open/ and datapackage.json
-```
-
-See [`docs/updating-data.md`](docs/updating-data.md).
+To change the data, see [Adapting unMissedCallEndar to your data](#adapting-unmissedcallendar-to-your-data).
 
 ## Requirements and support
 
