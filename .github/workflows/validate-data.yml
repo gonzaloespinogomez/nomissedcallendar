@@ -1,0 +1,30 @@
+name: Validate data
+
+on:
+  push:
+    paths: ["data/**", "src/configuracion.js", "tools/**", ".github/workflows/validate-data.yml"]
+  pull_request:
+    paths: ["data/**", "src/configuracion.js", "tools/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the master CSV files
+        run: python3 tools/validate_data.py
+      - name: Check that generated files are up to date
+        run: |
+          python3 tools/build_open_data.py
+          git diff --exit-code -- data/open data/datapackage.json \
+            || (echo "::error::Run python3 tools/build_open_data.py and commit the result" && exit 1)
+      - name: Validate the Data Package (Frictionless)
+        run: |
+          pip install --quiet frictionless
+          frictionless validate data/datapackage.json

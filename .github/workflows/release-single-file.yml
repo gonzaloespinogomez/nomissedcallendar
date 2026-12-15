@@ -1,0 +1,26 @@
+name: Attach single-file HTML to release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data
+        run: python3 tools/validate_data.py
+      - name: Build single-file HTML
+        run: |
+          python3 tools/build_single_file.py -o "dist/unMissedCallEndar-${{ github.event.release.tag_name }}.html"
+      - name: Upload to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" dist/*.html --clobber

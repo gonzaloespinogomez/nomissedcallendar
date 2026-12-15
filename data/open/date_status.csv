@@ -1,0 +1,8 @@
+code,description
+confirmed,Published or confirmed by the funding body
+funder_estimate,Forecast announced by the funding body
+previous_year_estimate,Estimated as the same dates as the previous edition (+1 year)
+not_active,No call that year
+discontinued,Programme discontinued or merged into another
+multiple_calls,Several calls or cut-off dates; see notes
+no_data,No information collected

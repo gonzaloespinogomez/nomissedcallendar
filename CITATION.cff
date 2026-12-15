@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. If you use the data, please also cite the dataset listed under references."
+type: software
+title: "unMissedCallEndar: a user-centred calendar of fragmented public research funding in Spain"
+abstract: >-
+  Static, server-free web application that shows research funding calls as a
+  filterable catalogue, an annual deadline calendar with five years of history
+  and three types of date (published, forecast by the funder, estimated from
+  the previous year), a list of upcoming deadlines and downloadable calendar
+  alerts (.ics). Interface in Spanish, Catalan and English. Data come from an
+  open dataset on Zenodo and are kept as CSV files that non-programmers can edit.
+  Originated at the Instituto de Microelectrónica de Barcelona (IMB-CNM, CSIC)
+  to cope with the growing number of projects and applications to funding
+  calls; part of the structural improvements of the María de Maeztu Unit of
+  Excellence CEX2023-001397-M, funded by MICIU/AEI/10.13039/501100011033.
+authors:
+  - family-names: "Espino Gómez"
+    given-names: "Gonzalo"
+    orcid: "https://orcid.org/0009-0003-2393-1764"
+    affiliation: "Instituto de Microelectrónica de Barcelona (IMB-CNM), CSIC"
+version: "2.6.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/gonzaloespinogomez/unmissedcallendar"
+url: "https://gonzaloespinogomez.github.io/unmissedcallendar/"
+# doi: "10.5281/zenodo.XXXXXXX"                       # TODO: add the Zenodo DOI of the GitHub release
+keywords:
+  - research funding
+  - funding calls
+  - grant deadlines
+  - research management
+  - research administration
+  - open data
+  - calendar
+  - static web application
+references:
+  - type: dataset
+    title: "Spanish National Research Council. General funding opportunities. Historical data of submission deadlines (2019–2026) and expected 2027 submission deadlines"
+    authors:
+      - family-names: "Espino Gómez"
+        given-names: "Gonzalo"
+        orcid: "https://orcid.org/0009-0003-2393-1764"
+    doi: "10.5281/zenodo.24747642"
+    publisher:
+      name: Zenodo
+    year: 2026
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Spanish National Research Council. General funding opportunities. Historical data of submission deadlines (2019–2025)"
+    authors:
+      - family-names: "Espino Gómez"
+        given-names: "Gonzalo"
+        orcid: "https://orcid.org/0009-0003-2393-1764"
+    doi: "10.5281/zenodo.21295261"
+    publisher:
+      name: Zenodo
+    year: 2026
+    license: CC-BY-4.0

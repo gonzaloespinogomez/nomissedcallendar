@@ -1,0 +1,7 @@
+data/convocatorias.csv text eol=crlf
+data/traducciones_convocatorias.csv text eol=crlf
+*.woff2 binary
+*.png binary
+*.pdf binary
+data/datos-embebidos.js linguist-generated=true
+data/open/** linguist-generated=true

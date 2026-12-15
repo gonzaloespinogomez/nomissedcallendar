@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>unMissedCallEndar</title>
+  <meta name="description" content="Catálogo de convocatorias de financiación de I+D+i · Funding opportunities catalogue · Catàleg de convocatòries de finançament.">
+  <!-- Montserrat (títulos) alojada en assets/fonts/ (licencia OFL); si no carga se usa Verdana. -->
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body class="cargando">
+  <!-- Los elementos con data-t muestran el texto de esa clave en el idioma activo (src/i18n/) -->
+  <a class="saltar" href="#vistas" data-t="app.saltar">Saltar al contenido</a>
+
+  <!-- ===================== CABECERA MÍNIMA: logo, nombre, pestañas, fecha de los datos e idioma ===================== -->
+  <header class="cabecera">
+    <!-- Logo del centro u organización: se configura en src/configuracion.js (logo, centroWeb).
+         Por defecto se muestra un marcador que indica dónde va el logo. -->
+    <a class="logo" id="logo-centro" data-t-title="cabecera.logo" data-t-aria="cabecera.logo">
+      <img id="logo-centro-img" src="assets/img/logo-centro.svg" alt="" height="30">
+    </a>
+    <!-- Nombre del aplicativo en mayúsculas y separado de las pestañas para no confundirse con ellas -->
+    <span class="cabecera-nombre" data-t="app.nombre">unMissedCallEndar</span>
+    <nav class="pestanas" role="tablist" data-t-aria="pestanas.aria">
+      <button type="button" role="tab" id="pestana-catalogo" aria-controls="vista-catalogo" data-t="pestanas.catalogo">Catálogo</button>
+      <button type="button" role="tab" id="pestana-calendario" aria-controls="vista-calendario" data-t="pestanas.calendario">Calendario de plazos</button>
+      <button type="button" role="tab" id="pestana-proximos" aria-controls="vista-proximos" data-t="pestanas.proximos">Próximos plazos</button>
+      <button type="button" role="tab" id="pestana-alertas" aria-controls="vista-alertas" data-t="pestanas.alertas">Alertas</button>
+      <button type="button" role="tab" id="pestana-datos" aria-controls="vista-datos" data-t="pestanas.datos">Sobre los datos</button>
+    </nav>
+    <!-- Fecha de la última actualización de los datos (se rellena al cargar) -->
+    <button type="button" class="actualizado" id="actualizado" data-t-title="cabecera.verFuentes">…</button>
+    <!-- Selector de idioma -->
+    <div class="selector-idioma" role="group" data-t-aria="cabecera.idioma">
+      <button type="button" data-lang="es" lang="es" title="Castellano" aria-pressed="true">ES</button>
+      <button type="button" data-lang="ca" lang="ca" title="Català" aria-pressed="false">CA</button>
+      <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+    </div>
+    <!-- Segundo logo opcional (p. ej. organismo al que pertenece el centro): CONFIG.logoSecundario -->
+    <img class="logo-secundario" id="logo-secundario" alt="" height="26" hidden>
+  </header>
+
+  <!-- ===================== PERFIL (General · Predoc · Postdoc), destacado ===================== -->
+  <div class="barra-perfil" id="perfil"></div>
+
+  <!-- ===================== FILTROS COMPARTIDOS ===================== -->
+  <div class="barra-filtros" id="filtros" role="search"></div>
+
+  <!-- ===================== VISTAS ===================== -->
+  <main id="vistas">
+    <div class="barra-vista" id="barra-vista"></div>
+    <section id="vista-catalogo" role="tabpanel" aria-labelledby="pestana-catalogo"><div id="contenido-catalogo"></div></section>
+    <section id="vista-calendario" role="tabpanel" aria-labelledby="pestana-calendario" hidden><div id="contenido-calendario" class="contenedor-calendario"></div></section>
+    <section id="vista-proximos" role="tabpanel" aria-labelledby="pestana-proximos" hidden><div id="contenido-proximos"></div></section>
+    <section id="vista-alertas" role="tabpanel" aria-labelledby="pestana-alertas" hidden><div id="contenido-alertas"></div></section>
+    <section id="vista-datos" role="tabpanel" aria-labelledby="pestana-datos" hidden><div id="contenido-datos"></div></section>
+  </main>
+
+  <footer class="pie">
+    <p data-t="pie.texto">Versión 2.6.0. Fechas orientativas: consulta siempre la convocatoria oficial antes de planificar una solicitud.</p>
+    <p class="pie-datos" data-t="pie.datos">Datos de convocatorias: G. Espino Gómez, dataset abierto en Zenodo (doi:10.5281/zenodo.24747642, CC BY 4.0). Código abierto, ver README.</p>
+  </footer>
+
+  <!-- Elementos flotantes -->
+  <div id="velo" class="velo" hidden></div>
+  <aside id="ficha" class="ficha" hidden role="dialog" aria-modal="true" aria-labelledby="ficha-titulo"></aside>
+  <div id="tooltip" class="tooltip" hidden role="tooltip"></div>
+  <div id="mensaje" class="mensaje" hidden role="status" aria-live="polite"></div>
+
+  <!-- ===================== SCRIPTS (orden importante) ===================== -->
+  <script src="src/configuracion.js"></script>
+  <script src="src/utilidades.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/i18n/es.js"></script>
+  <script src="src/i18n/ca.js"></script>
+  <script src="src/i18n/en.js"></script>
+  <script src="src/modelo-datos.js"></script>
+  <script src="src/alertas-ics.js"></script>
+  <script src="src/componentes.js"></script>
+  <script src="src/vista-catalogo.js"></script>
+  <script src="src/vista-calendario.js"></script>
+  <script src="src/vista-proximos.js"></script>
+  <script src="src/vista-alertas.js"></script>
+  <script src="src/vista-datos.js"></script>
+  <script src="data/datos-embebidos.js"></script>
+  <script src="src/aplicacion.js"></script>
+</body>
+</html>
