@@ -69,48 +69,6 @@ autónomo que se puede enviar por correo o usar sin conexión (no se guarda en e
 repositorio). Para generarlo: `python3 tools/build_single_file.py` (sale en
 `dist/`, que git ignora).
 
-## Adaptar unMissedCallEndar a tus datos
-
-Cambiar los datos es la tarea más habitual y **no requiere tocar el código**.
-La aplicación lee dos archivos CSV:
-
-| Archivo | Qué contiene |
-|---|---|
-| `data/convocatorias.csv` | las convocatorias y sus fechas (archivo maestro) |
-| `data/traducciones_convocatorias.csv` | textos en catalán e inglés de cada convocatoria |
-
-**Qué es `data/datos-embebidos.js`.** Cuando `index.html` se abre con doble
-clic (`file://`), el navegador no deja que la página lea otros archivos del
-disco, así que la aplicación no puede abrir los CSV. `datos-embebidos.js` es
-una copia de los dos CSV empaquetada como JavaScript, que el navegador *sí*
-carga. Cuando la aplicación se sirve desde un servidor web (GitHub Pages,
-Cloudflare Pages o cualquier alojamiento) lee los CSV directamente y esta copia
-no se usa.
-
-> **Importante:** después de cambiar un CSV, regenera `datos-embebidos.js`.
-> Si no, la aplicación abierta con doble clic seguirá mostrando los datos
-> **antiguos**, aunque la versión web ya muestre los nuevos.
-
-**Pasos** (Python 3, sin paquetes adicionales):
-
-1. Edita `data/convocatorias.csv` con una hoja de cálculo, o sustitúyelo por tu
-   propio archivo. Mantén **el mismo nombre de archivo** y las mismas columnas
-   (`ID`, `Short name`, `Call`, `Objective`, `Category`, `Funding Body` y dos
-   columnas por año: `AAAA Application window open` / `closed`). Guárdalo como
-   *CSV UTF-8* con `;` como separador y fechas `DD/MM/AAAA`.
-2. Compruébalo: `python3 tools/validate_data.py` (corrige todos los `ERROR`).
-3. Regenera los archivos derivados:
-   ```bash
-   python3 tools/build_embedded_data.py   # data/datos-embebidos.js (uso con doble clic)
-   python3 tools/build_open_data.py       # data/open/ y datapackage.json (reutilización)
-   ```
-4. Abre la aplicación y revisa «Sobre los datos»: muestra la fecha de
-   actualización y los avisos sobre el archivo nuevo.
-5. Haz commit y push. La versión web se actualiza sola.
-
-Cómo añadir un año, una convocatoria o una categoría se explica en
-[`docs/updating-data.md`](docs/updating-data.md) (en inglés).
-
 ## Estructura
 
 | Carpeta | Contenido |
@@ -153,6 +111,48 @@ Para cambiar los datos, ver [Adaptar unMissedCallEndar a tus datos](#adaptar-unm
 - ¿Una fecha errónea o falta una convocatoria? Abre una *issue* con la
   convocatoria, el año y el enlace a la fuente oficial (ver
   [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## Adaptar unMissedCallEndar a tus datos
+
+Cambiar los datos es la tarea más habitual y **no requiere tocar el código**.
+La aplicación lee dos archivos CSV:
+
+| Archivo | Qué contiene |
+|---|---|
+| `data/convocatorias.csv` | las convocatorias y sus fechas (archivo maestro) |
+| `data/traducciones_convocatorias.csv` | textos en catalán e inglés de cada convocatoria |
+
+**Qué es `data/datos-embebidos.js`.** Cuando `index.html` se abre con doble
+clic (`file://`), el navegador no deja que la página lea otros archivos del
+disco, así que la aplicación no puede abrir los CSV. `datos-embebidos.js` es
+una copia de los dos CSV empaquetada como JavaScript, que el navegador *sí*
+carga. Cuando la aplicación se sirve desde un servidor web (GitHub Pages,
+Cloudflare Pages o cualquier alojamiento) lee los CSV directamente y esta copia
+no se usa.
+
+> **Importante:** después de cambiar un CSV, regenera `datos-embebidos.js`.
+> Si no, la aplicación abierta con doble clic seguirá mostrando los datos
+> **antiguos**, aunque la versión web ya muestre los nuevos.
+
+**Pasos** (Python 3, sin paquetes adicionales):
+
+1. Edita `data/convocatorias.csv` con una hoja de cálculo, o sustitúyelo por tu
+   propio archivo. Mantén **el mismo nombre de archivo** y las mismas columnas
+   (`ID`, `Short name`, `Call`, `Objective`, `Category`, `Funding Body` y dos
+   columnas por año: `AAAA Application window open` / `closed`). Guárdalo como
+   *CSV UTF-8* con `;` como separador y fechas `DD/MM/AAAA`.
+2. Compruébalo: `python3 tools/validate_data.py` (corrige todos los `ERROR`).
+3. Regenera los archivos derivados:
+   ```bash
+   python3 tools/build_embedded_data.py   # data/datos-embebidos.js (uso con doble clic)
+   python3 tools/build_open_data.py       # data/open/ y datapackage.json (reutilización)
+   ```
+4. Abre la aplicación y revisa «Sobre los datos»: muestra la fecha de
+   actualización y los avisos sobre el archivo nuevo.
+5. Haz commit y push. La versión web se actualiza sola.
+
+Cómo añadir un año, una convocatoria o una categoría se explica en
+[`docs/updating-data.md`](docs/updating-data.md) (en inglés).
 
 ## Adaptarla a otro centro
 
