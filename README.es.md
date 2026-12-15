@@ -38,6 +38,30 @@ se configuren, la interfaz muestra marcadores que indican dónde van.
 - **Cómo citar:** ver [CITATION.cff](CITATION.cff) (GitHub muestra el botón «Cite this repository»)
 - **Versión:** 2.6.0 · [Cambios](CHANGELOG.md)
 
+## ¿Por qué unMissedCallEndar?
+
+Las oportunidades de financiación de la investigación están dispersas entre
+muchos organismos y niveles (europeo, estatal y autonómico), cada uno con su
+propio portal, formato y calendario. El personal investigador y las oficinas de
+apoyo a la investigación tienen que vigilarlos todos, y es fácil que se escapen
+convocatorias relevantes para un centro.
+
+La mayoría de los portales publican una convocatoria sólo cuando ya está
+abierta, con unas pocas semanas para presentar la solicitud. Sin embargo, una
+buena propuesta requiere meses de preparación: para planificar hay que saber
+*cuándo* se abrirá una convocatoria, no sólo que existe. Esta información
+rara vez se publica de forma estructurada y reutilizable.
+
+unMissedCallEndar reúne en un único calendario las convocatorias relevantes
+para un centro y distingue tres tipos de fechas: **confirmadas** (publicadas
+oficialmente), **previstas** (anunciadas con antelación por el financiador) y
+**estimadas** (deducidas de años anteriores). Así los equipos pueden planificar
+con antelación en lugar de reaccionar.
+
+*En el artículo que acompaña a la herramienta (de próxima publicación en Open
+Research Europe) se presenta un análisis detallado del panorama de la
+información sobre financiación.*
+
 ## Qué hace
 
 | Pestaña | Para qué sirve |

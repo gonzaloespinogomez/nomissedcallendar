@@ -38,6 +38,26 @@ interface shows placeholders that mark where they go.
 - **How to cite:** see [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button)
 - **Version:** 2.6.0 · [Changelog](CHANGELOG.md)
 
+## Why unMissedCallEndar?
+
+Research funding opportunities are scattered across many bodies and levels
+(European, national and regional), each with its own portal, format and
+calendar. Researchers and research-support offices have to monitor all of
+them, and calls relevant to one centre are easy to miss.
+
+Most portals publish a call only once it is open, with a few weeks to apply.
+Yet good proposals take months to prepare: planning needs to know *when* a call
+will open, not just that it exists. This information is rarely published in a
+structured, reusable form.
+
+unMissedCallEndar brings the calls relevant to a centre into a single calendar
+and distinguishes three kinds of dates: **confirmed** (officially published),
+**forecast** (announced in advance by the funder) and **estimated** (inferred
+from previous years). This lets teams plan ahead instead of reacting.
+
+*A detailed analysis of the funding information landscape is presented in the
+accompanying article (forthcoming in Open Research Europe).*
+
 ## What it does
 
 | Tab | Purpose |
