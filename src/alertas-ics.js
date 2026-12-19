@@ -122,7 +122,7 @@ Catalogo.ics = (function () {
 
   // Genera el texto completo del .ics para una lista de convocatorias
   function generar(lista, opciones, hoy) {
-    const lineas = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + CFG.centro + '//unMissedCallEndar//ES',
+    const lineas = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + CFG.centro + '//noMissedCallEndar//ES',
       'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + txt(Catalogo.t('ics.calendario', { centro: CFG.centro })), 'X-WR-TIMEZONE:Europe/Madrid'];
     let n = 0;
     lista.forEach(function (c) {

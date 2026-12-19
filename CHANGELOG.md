@@ -5,7 +5,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/); versions follow
 
 ## [2.6.0] - 2026-12-15
 
-The tool is now called **unMissedCallEndar** (repository slug `unmissedcallendar`).
+The tool is now called **noMissedCallEndar** (repository slug `nomissedcallendar`).
 
 First open-source release. The application behaves as in 2.5.3; the changes
 are about structure, documentation and data interoperability.
@@ -13,7 +13,7 @@ are about structure, documentation and data interoperability.
 ### Changed
 
 - Mobile: the active tab is scrolled into view in the narrow tab bar; added a favicon (also inlined in the single-file build).
-- README: new section "Adapting unMissedCallEndar to your data" (replacing the CSV, what `datos-embebidos.js` is, regeneration and validation).
+- README: new section "Adapting noMissedCallEndar to your data" (replacing the CSV, what `datos-embebidos.js` is, regeneration and validation).
 - Added the origin of the tool at IMB-CNM (CSIC) and the María de Maeztu acknowledgement (README, CITATION.cff, codemeta.json, "About the data" view and footer).
 - Repository reorganised: `js/` → `src/`, `js/idiomas/` → `src/i18n/`,
   `css/`, `fonts/`, `img/` → `assets/`, `datos/` → `data/`. Paths in

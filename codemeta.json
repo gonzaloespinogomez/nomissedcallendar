@@ -1,10 +1,10 @@
 {
   "@context": "https://w3id.org/codemeta/3.0",
   "@type": "SoftwareSourceCode",
-  "name": "unMissedCallEndar",
+  "name": "noMissedCallEndar",
   "alternateName": [
     "Catálogo de financiación",
-    "unmissedcallendar"
+    "nomissedcallendar"
   ],
   "description": "A user-centred calendar of fragmented public research funding in Spain. Static, server-free web application that shows research funding calls as a filterable catalogue, an annual deadline calendar with history and three types of date, upcoming deadlines and downloadable .ics alerts. Interface in Spanish, Catalan and English; data in CSV from an open Zenodo dataset.",
   "version": "2.6.0",
@@ -72,7 +72,7 @@
     "name": "Instituto de Microelectrónica de Barcelona (IMB-CNM, CSIC)",
     "url": "https://www.imb-cnm.csic.es"
   },
-  "codeRepository": "https://github.com/gonzaloespinogomez/unmissedcallendar",
-  "url": "https://gonzaloespinogomez.github.io/unmissedcallendar/",
-  "issueTracker": "https://github.com/gonzaloespinogomez/unmissedcallendar/issues"
+  "codeRepository": "https://github.com/gonzaloespinogomez/nomissedcallendar",
+  "url": "https://gonzaloespinogomez.github.io/nomissedcallendar/",
+  "issueTracker": "https://github.com/gonzaloespinogomez/nomissedcallendar/issues"
 }

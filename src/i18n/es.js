@@ -9,8 +9,8 @@ Catalogo.IDIOMAS = Catalogo.IDIOMAS || {};
 Catalogo.IDIOMAS.es = {
 
   // --- app ---
-  "app.tituloPagina": "unMissedCallEndar · {centro}",
-  "app.nombre": "unMissedCallEndar",
+  "app.tituloPagina": "noMissedCallEndar · {centro}",
+  "app.nombre": "noMissedCallEndar",
   "app.saltar": "Saltar al contenido",
 
   // --- cabecera ---
@@ -198,7 +198,7 @@ Catalogo.IDIOMAS.es = {
   "ics.estimada": "ESTIMADA",
   "ics.plazo": "Plazo",
   "ics.atencion": "ATENCIÓN: fecha estimada; confírmala en la convocatoria oficial.",
-  "ics.generado": "Generado por unMissedCallEndar ({centro}).",
+  "ics.generado": "Generado por noMissedCallEndar ({centro}).",
   "ics.cierre": "Cierre",
   "ics.abre": "Abre",
   "ics.faltan.uno": "Falta 1 día",
@@ -238,7 +238,7 @@ Catalogo.IDIOMAS.es = {
   "datos.actualizar": "Actualizar los datos",
   "datos.actualizarHtml": "Edita los CSV de la carpeta <code>data/</code> (UTF-8, separador «;»). Después ejecuta <code>python3 tools/build_embedded_data.py</code> para regenerar <code>data/datos-embebidos.js</code> (necesario si el catálogo se abre con doble clic) y <code>python3 tools/build_open_data.py</code> para actualizar los datos normalizados de <code>data/open/</code>. Instrucciones en <code>docs/updating-data.md</code>.",
   "datos.origen": "Origen de la herramienta",
-  "datos.origenTexto": "unMissedCallEndar se originó en el Instituto de Microelectrónica de Barcelona (IMB-CNM, CSIC) debido al creciente número de proyectos y de concurrencia a oportunidades de financiación. Ha permitido automatizar tareas y mejorar la planificación, la concurrencia y la eficiencia general del centro. El proyecto se engloba dentro de las mejoras estructurales de la Unidad de Excelencia María de Maeztu CEX2023-001397-M, financiada por MICIU/AEI/10.13039/501100011033.",
+  "datos.origenTexto": "noMissedCallEndar se originó en el Instituto de Microelectrónica de Barcelona (IMB-CNM, CSIC) debido al creciente número de proyectos y de concurrencia a oportunidades de financiación. Ha permitido automatizar tareas y mejorar la planificación, la concurrencia y la eficiencia general del centro. El proyecto se engloba dentro de las mejoras estructurales de la Unidad de Excelencia María de Maeztu CEX2023-001397-M, financiada por MICIU/AEI/10.13039/501100011033.",
 
   // --- aviso ---
   "aviso.vacio": "El archivo está vacío o no se ha podido leer.",

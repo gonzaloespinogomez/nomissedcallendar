@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- unMissedCallEndar icon (MIT licence, see LICENSE) -->
+  <!-- noMissedCallEndar icon (MIT licence, see LICENSE) -->
   <rect x="5" y="10" width="54" height="50" rx="6" fill="#fff" stroke="#1c4292" stroke-width="4"/>
   <path d="M5 24h54" stroke="#1c4292" stroke-width="4"/>
   <path d="M19 4v12M45 4v12" stroke="#1c4292" stroke-width="4" stroke-linecap="round"/>

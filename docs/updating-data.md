@@ -24,7 +24,7 @@ files from `file://`). From a web server the CSV files are read directly.
    review the warnings listed there.
 5. **Publish**: commit and push. If the site is on GitHub Pages or Cloudflare
    Pages it updates by itself. To share a single-file copy, publish a
-   GitHub release: the workflow attaches `unMissedCallEndar-<version>.html` to it
+   GitHub release: the workflow attaches `noMissedCallEndar-<version>.html` to it
    (or run `python3 tools/build_single_file.py` locally).
 
 ## Adding a new year
