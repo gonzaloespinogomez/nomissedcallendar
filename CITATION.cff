@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below. If you use the data, please also cite the dataset listed under references."
 type: software
-title: "unMissedCallEndar: a user-centred calendar of fragmented public research funding in Spain"
+title: "noMissedCallEndar: a user-centred calendar of fragmented public research funding in Spain"
 abstract: >-
   Static, server-free web application that shows research funding calls as a
   filterable catalogue, an annual deadline calendar with five years of history
@@ -21,8 +21,8 @@ authors:
 version: "2.6.0"
 date-released: "2026-12-15"
 license: MIT
-repository-code: "https://github.com/gonzaloespinogomez/unmissedcallendar"
-url: "https://gonzaloespinogomez.github.io/unmissedcallendar/"
+repository-code: "https://github.com/gonzaloespinogomez/nomissedcallendar"
+url: "https://gonzaloespinogomez.github.io/nomissedcallendar/"
 # doi: "10.5281/zenodo.XXXXXXX"                       # TODO: add the Zenodo DOI of the GitHub release
 keywords:
   - research funding

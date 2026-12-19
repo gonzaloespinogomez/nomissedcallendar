@@ -1,4 +1,4 @@
-# unMissedCallEndar
+# noMissedCallEndar
 
 ```text
                               __  __ _               _
@@ -29,7 +29,7 @@ logo and website of the research centre, university or company that runs it
 are set in one configuration file (`src/configuracion.js`), and until then the
 interface shows placeholders that mark where they go.
 
-**Live demo:** <https://gonzaloespinogomez.github.io/unmissedcallendar/> (GitHub Pages)
+**Live demo:** <https://gonzaloespinogomez.github.io/nomissedcallendar/> (GitHub Pages)
 
 ![Deadline calendar for 2027: confirmed windows (solid), windows forecast by the funder (hatched) and windows estimated from the previous year (dashed)](docs/img/screenshot-calendar.png)
 
@@ -38,7 +38,7 @@ interface shows placeholders that mark where they go.
 - **How to cite:** see [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button)
 - **Version:** 2.6.0 · [Changelog](CHANGELOG.md)
 
-## Why unMissedCallEndar?
+## Why noMissedCallEndar?
 
 Research funding opportunities are scattered across many bodies and levels
 (European, national and regional), each with its own portal, format and
@@ -50,7 +50,7 @@ Yet good proposals take months to prepare: planning needs to know *when* a call
 will open, not just that it exists. This information is rarely published in a
 structured, reusable form.
 
-unMissedCallEndar brings the calls relevant to a centre into a single calendar
+noMissedCallEndar brings the calls relevant to a centre into a single calendar
 and distinguishes three kinds of dates: **confirmed** (officially published),
 **forecast** (announced in advance by the funder) and **estimated** (inferred
 from previous years). This lets teams plan ahead instead of reacting.
@@ -138,7 +138,7 @@ vocabulary for the date type, translations, JSON). All files and columns are
 described in [`data/datapackage.json`](data/datapackage.json) and
 [`docs/data-model.md`](docs/data-model.md).
 
-To change the data, see [Adapting unMissedCallEndar to your data](#adapting-unmissedcallendar-to-your-data).
+To change the data, see [Adapting noMissedCallEndar to your data](#adapting-nomissedcallendar-to-your-data).
 
 ## Requirements and support
 
@@ -147,7 +147,7 @@ To change the data, see [Adapting unMissedCallEndar to your data](#adapting-unmi
 - Found a wrong date or a missing call? Open an issue with the call, the year
   and a link to the official source (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-## Adapting unMissedCallEndar to your data
+## Adapting noMissedCallEndar to your data
 
 Changing the data is the most common task, and it needs **no change to the
 code**. The app reads two CSV files:
@@ -226,7 +226,7 @@ before planning an application.
 
 ## Origin
 
-unMissedCallEndar originated at the Instituto de Microelectrónica de Barcelona
+noMissedCallEndar originated at the Instituto de Microelectrónica de Barcelona
 (IMB-CNM, CSIC) in response to the growing number of research projects and of
 applications to funding opportunities handled by the centre. Gathering calls and
 deadlines from many funders in one place has made it possible to automate tasks

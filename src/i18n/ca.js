@@ -9,8 +9,8 @@ Catalogo.IDIOMAS = Catalogo.IDIOMAS || {};
 Catalogo.IDIOMAS.ca = {
 
   // --- app ---
-  "app.tituloPagina": "unMissedCallEndar · {centro}",
-  "app.nombre": "unMissedCallEndar",
+  "app.tituloPagina": "noMissedCallEndar · {centro}",
+  "app.nombre": "noMissedCallEndar",
   "app.saltar": "Salta al contingut",
 
   // --- cabecera ---
@@ -198,7 +198,7 @@ Catalogo.IDIOMAS.ca = {
   "ics.estimada": "ESTIMADA",
   "ics.plazo": "Termini",
   "ics.atencion": "ATENCIÓ: data estimada; confirma-la a la convocatòria oficial.",
-  "ics.generado": "Generat per unMissedCallEndar ({centro}).",
+  "ics.generado": "Generat per noMissedCallEndar ({centro}).",
   "ics.cierre": "Tancament",
   "ics.abre": "Obre",
   "ics.faltan.uno": "Falta 1 dia",
@@ -238,7 +238,7 @@ Catalogo.IDIOMAS.ca = {
   "datos.actualizar": "Actualitzar les dades",
   "datos.actualizarHtml": "Edita els CSV de la carpeta <code>data/</code> (UTF-8, separador «;»). Després executa <code>python3 tools/build_embedded_data.py</code> per regenerar <code>data/datos-embebidos.js</code> (necessari si el catàleg s'obre amb doble clic) i <code>python3 tools/build_open_data.py</code> per actualitzar les dades normalitzades de <code>data/open/</code>. Instruccions a <code>docs/updating-data.md</code>.",
   "datos.origen": "Origen de l'eina",
-  "datos.origenTexto": "unMissedCallEndar es va originar a l'Institut de Microelectrònica de Barcelona (IMB-CNM, CSIC) a causa del creixent nombre de projectes i de concurrència a oportunitats de finançament. Ha permès automatitzar tasques i millorar la planificació, la concurrència i l'eficiència general del centre. El projecte s'emmarca dins de les millores estructurals de la Unitat d'Excel·lència María de Maeztu CEX2023-001397-M, finançada per MICIU/AEI/10.13039/501100011033.",
+  "datos.origenTexto": "noMissedCallEndar es va originar a l'Institut de Microelectrònica de Barcelona (IMB-CNM, CSIC) a causa del creixent nombre de projectes i de concurrència a oportunitats de finançament. Ha permès automatitzar tasques i millorar la planificació, la concurrència i l'eficiència general del centre. El projecte s'emmarca dins de les millores estructurals de la Unitat d'Excel·lència María de Maeztu CEX2023-001397-M, finançada per MICIU/AEI/10.13039/501100011033.",
 
   // --- aviso ---
   "aviso.vacio": "El fitxer és buit o no s'ha pogut llegir.",

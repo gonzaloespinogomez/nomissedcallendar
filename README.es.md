@@ -1,4 +1,4 @@
-# unMissedCallEndar
+# noMissedCallEndar
 
 ```text
                               __  __ _               _
@@ -29,7 +29,7 @@ nombre, el logo y la web del centro de investigación, universidad o empresa que
 la use se configuran en un solo archivo (`src/configuracion.js`); mientras no
 se configuren, la interfaz muestra marcadores que indican dónde van.
 
-**Demo:** <https://gonzaloespinogomez.github.io/unmissedcallendar/> (GitHub Pages)
+**Demo:** <https://gonzaloespinogomez.github.io/nomissedcallendar/> (GitHub Pages)
 
 ![Calendario de plazos de 2027: plazos confirmados (barra sólida), previstos por el organismo (rayada) y estimados a partir del año anterior (discontinua)](docs/img/screenshot-calendar.png)
 
@@ -38,7 +38,7 @@ se configuren, la interfaz muestra marcadores que indican dónde van.
 - **Cómo citar:** ver [CITATION.cff](CITATION.cff) (GitHub muestra el botón «Cite this repository»)
 - **Versión:** 2.6.0 · [Cambios](CHANGELOG.md)
 
-## ¿Por qué unMissedCallEndar?
+## ¿Por qué noMissedCallEndar?
 
 Las oportunidades de financiación de la investigación están dispersas entre
 muchos organismos y niveles (europeo, estatal y autonómico), cada uno con su
@@ -52,7 +52,7 @@ buena propuesta requiere meses de preparación: para planificar hay que saber
 *cuándo* se abrirá una convocatoria, no sólo que existe. Esta información
 rara vez se publica de forma estructurada y reutilizable.
 
-unMissedCallEndar reúne en un único calendario las convocatorias relevantes
+noMissedCallEndar reúne en un único calendario las convocatorias relevantes
 para un centro y distingue tres tipos de fechas: **confirmadas** (publicadas
 oficialmente), **previstas** (anunciadas con antelación por el financiador) y
 **estimadas** (deducidas de años anteriores). Así los equipos pueden planificar
@@ -126,7 +126,7 @@ vocabulario controlado para el tipo de fecha, traducciones y JSON. Todas las
 columnas están descritas en [`data/datapackage.json`](data/datapackage.json)
 (estándar Frictionless) y en [`docs/data-model.md`](docs/data-model.md).
 
-Para cambiar los datos, ver [Adaptar unMissedCallEndar a tus datos](#adaptar-unmissedcallendar-a-tus-datos).
+Para cambiar los datos, ver [Adaptar noMissedCallEndar a tus datos](#adaptar-nomissedcallendar-a-tus-datos).
 
 ## Requisitos y soporte
 
@@ -136,7 +136,7 @@ Para cambiar los datos, ver [Adaptar unMissedCallEndar a tus datos](#adaptar-unm
   convocatoria, el año y el enlace a la fuente oficial (ver
   [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-## Adaptar unMissedCallEndar a tus datos
+## Adaptar noMissedCallEndar a tus datos
 
 Cambiar los datos es la tarea más habitual y **no requiere tocar el código**.
 La aplicación lee dos archivos CSV:
@@ -217,7 +217,7 @@ convocatoria oficial antes de planificar una solicitud.
 
 ## Origen
 
-unMissedCallEndar se originó en el Instituto de Microelectrónica de Barcelona
+noMissedCallEndar se originó en el Instituto de Microelectrónica de Barcelona
 (IMB-CNM, CSIC) debido al creciente número de proyectos y de concurrencia a
 oportunidades de financiación del centro. Reunir en un solo lugar las
 convocatorias y los plazos de muchos financiadores ha permitido automatizar

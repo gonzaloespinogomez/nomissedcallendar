@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Bundle the web app into one self-contained HTML file.
 
-The result (dist/unMissedCallEndar.html) inlines the stylesheet, the
+The result (dist/noMissedCallEndar.html) inlines the stylesheet, the
 fonts, the images and every script, including data/datos-embebidos.js, so it
 can be sent by e-mail, put on an intranet or opened offline with a double
 click. Run tools/build_embedded_data.py first so the bundled data is current.
 
-Usage:  python3 tools/build_single_file.py [-o dist/unMissedCallEndar.html]
+Usage:  python3 tools/build_single_file.py [-o dist/noMissedCallEndar.html]
 """
 from __future__ import annotations
 
@@ -52,7 +52,7 @@ def inline_js(src: str) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("-o", "--output", default="dist/unMissedCallEndar.html")
+    ap.add_argument("-o", "--output", default="dist/noMissedCallEndar.html")
     args = ap.parse_args()
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', lambda m: inline_css(m.group(1)), html)
